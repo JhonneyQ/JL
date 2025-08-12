@@ -1,10 +1,9 @@
-public class Test {
-    public void tested(){
-        System.out.println("how are you");
-    }
+class Test {
+    String name;
 
+    boolean check;
 
-    public static void hesab(){
-        System.out.println("isleyir");
+    public void misal(String mis){
+        System.out.println(mis);
     }
 }
